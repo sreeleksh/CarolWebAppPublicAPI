@@ -1,0 +1,1642 @@
+2026-04-24 06:48:45.8258 - Registered model binder providers, in the following order: Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider -   
+            
+
+2026-04-24 06:48:46.1280 - Hosting starting -   
+            
+
+2026-04-24 06:48:46.3111 - User profile is available. Using 'C:\Users\vinee\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. -   
+            
+
+2026-04-24 06:48:46.4154 - Reading data from file 'C:\Users\vinee\AppData\Local\ASP.NET\DataProtection-Keys\key-cd93f4b4-b4ce-4fba-881a-64d36cb56e50.xml'. -   
+            
+
+2026-04-24 06:48:46.4719 - Found key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50}. -   
+            
+
+2026-04-24 06:48:46.5160 - Considering key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} with expiration date 2026-06-07 06:27:23Z as default key. -   
+            
+
+2026-04-24 06:48:46.5212 - Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 -   
+            
+
+2026-04-24 06:48:46.5353 - Decrypting secret element using Windows DPAPI. -   
+            
+
+2026-04-24 06:48:46.5353 - Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 -   
+            
+
+2026-04-24 06:48:46.5539 - Opening CNG algorithm 'AES' from provider '(null)' with chaining mode CBC. -   
+            
+
+2026-04-24 06:48:46.5539 - Opening CNG algorithm 'SHA256' from provider '(null)' with HMAC. -   
+            
+
+2026-04-24 06:48:46.5539 - Using key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} as the default key. -   
+            
+
+2026-04-24 06:48:46.5539 - Key ring with default key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} was loaded during application startup. -   
+            
+
+2026-04-24 06:48:46.6116 - Middleware loaded -   
+            
+
+2026-04-24 06:48:46.6303 - Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (14944 B). -   
+            
+
+2026-04-24 06:48:46.6508 - Middleware loaded. Script /_framework/blazor-hotreload.js (799 B). -   
+            
+
+2026-04-24 06:48:47.0050 - Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True} -   
+            
+
+2026-04-24 06:48:47.0050 - Wildcard detected, all requests with hosts will be allowed. -   
+            
+
+2026-04-24 06:48:47.0645 - Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true -   
+            
+
+2026-04-24 06:48:47.0857 - Loaded hosting startup assembly CarolErpPublicWebApp -   
+            
+
+2026-04-24 06:48:47.0857 - Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh -   
+            
+
+2026-04-24 06:48:47.0857 - Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery -   
+            
+
+2026-04-24 06:48:47.0857 - Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net -   
+            
+
+2026-04-24 06:48:47.1930 - Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 06:48:47.1930 - Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 06:48:47.2597 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - - - -   
+            
+
+2026-04-24 06:48:47.3718 - Application started. Press Ctrl+C to shut down. -   
+            
+
+2026-04-24 06:48:47.3866 - Hosting environment: Development -   
+            
+
+2026-04-24 06:48:47.3932 - Content root path: F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp -   
+            
+
+2026-04-24 06:48:47.3932 - Hosting started -   
+            
+
+2026-04-24 06:48:50.7102 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:50.8375 - Response markup is scheduled to include Browser Link script injection. -   
+            
+
+2026-04-24 06:48:50.8578 - Response markup is scheduled to include browser refresh script injection. -   
+            
+
+2026-04-24 06:48:50.9447 - Response markup was updated to include Browser Link script injection. -   
+            
+
+2026-04-24 06:48:50.9689 - Response markup was updated to include browser refresh script injection. -   
+            
+
+2026-04-24 06:48:50.9787 - Connection ID "18374686480476930051" disconnecting. -   
+            
+
+2026-04-24 06:48:50.9787 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 - text/html;charset=utf-8 3757.3505ms -   
+            
+
+2026-04-24 06:48:51.0275 - Request starting HTTP/2 GET https://localhost:44323/swagger/swagger-ui-standalone-preset.js - - - -   
+            
+
+2026-04-24 06:48:51.0275 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.css - - - -   
+            
+
+2026-04-24 06:48:51.0275 - Request starting HTTP/2 GET https://localhost:44323/swagger/swagger-ui-bundle.js - - - -   
+            
+
+2026-04-24 06:48:51.0275 - Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - - - -   
+            
+
+2026-04-24 06:48:51.0275 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:51.0275 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:51.0275 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:51.0275 - Request starting HTTP/2 GET https://localhost:44323/swagger/swagger-ui.css - - - -   
+            
+
+2026-04-24 06:48:51.0275 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:51.0439 - The file /swagger-ui-bundle.js was not modified -   
+            
+
+2026-04-24 06:48:51.0439 - The file /swagger-ui.css was not modified -   
+            
+
+2026-04-24 06:48:51.0439 - The file /swagger-ui-standalone-preset.js was not modified -   
+            
+
+2026-04-24 06:48:51.0439 - The file /index.css was not modified -   
+            
+
+2026-04-24 06:48:51.0439 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.js - - - -   
+            
+
+2026-04-24 06:48:51.0439 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:51.0439 - Connection ID "18302628886439002115" disconnecting. -   
+            
+
+2026-04-24 06:48:51.0439 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.js - 200 - application/javascript;charset=utf-8 2.5440ms -   
+            
+
+2026-04-24 06:48:51.0439 - Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - - - -   
+            
+
+2026-04-24 06:48:51.0544 - Script injected: /_framework/aspnetcore-browser-refresh.js -   
+            
+
+2026-04-24 06:48:51.0544 - Handled. Status code: 304 File: /swagger-ui-standalone-preset.js -   
+            
+
+2026-04-24 06:48:51.0544 - Handled. Status code: 304 File: /swagger-ui.css -   
+            
+
+2026-04-24 06:48:51.0544 - Handled. Status code: 304 File: /swagger-ui-bundle.js -   
+            
+
+2026-04-24 06:48:51.0544 - Handled. Status code: 304 File: /index.css -   
+            
+
+2026-04-24 06:48:51.0544 - Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 14944 application/javascript;+charset=utf-8 6.5004ms -   
+            
+
+2026-04-24 06:48:51.0544 - Request finished HTTP/2 GET https://localhost:44323/swagger/swagger-ui-bundle.js - 304 - text/javascript 31.9808ms -   
+            
+
+2026-04-24 06:48:51.0544 - Request finished HTTP/2 GET https://localhost:44323/swagger/swagger-ui-standalone-preset.js - 304 - text/javascript 31.7133ms -   
+            
+
+2026-04-24 06:48:51.0544 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.css - 304 - text/css 32.6619ms -   
+            
+
+2026-04-24 06:48:51.0544 - Request finished HTTP/2 GET https://localhost:44323/swagger/swagger-ui.css - 304 - text/css 30.6339ms -   
+            
+
+2026-04-24 06:48:51.1705 - Connection ID "18014398518877224963" disconnecting. -   
+            
+
+2026-04-24 06:48:51.1705 - Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 143.6641ms -   
+            
+
+2026-04-24 06:48:51.3418 - Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - - - -   
+            
+
+2026-04-24 06:48:51.3467 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:48:51.3800 - Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 38.2918ms -   
+            
+
+2026-04-24 06:49:34.2940 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 06:49:34.2940 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 06:49:34.2940 - POST requests are not supported -   
+            
+
+2026-04-24 06:49:34.3591 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:49:34.3591 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:49:34.3591 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:49:34.3645 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 06:49:34.3645 - CORS policy execution successful. -   
+            
+
+2026-04-24 06:49:34.7798 - Connection ID "18230571305285976065" disconnecting. -   
+            
+
+2026-04-24 06:49:34.7798 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - 401 - application/json 486.0033ms -   
+            
+
+2026-04-24 06:49:58.5608 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 06:49:58.7415 - Successfully validated the token. -   
+            
+
+2026-04-24 06:49:58.7415 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 06:49:58.7415 - POST requests are not supported -   
+            
+
+2026-04-24 06:49:58.7415 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:49:58.7415 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:49:58.7415 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:49:58.7415 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 06:49:58.7415 - CORS policy execution successful. -   
+            
+
+2026-04-24 06:49:59.1077 - Something went wrong: System.FormatException: The input string 'LISS' was not in a correct format.
+   at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)
+   at System.Int32.Parse(String s)
+   at CarolErpPublicWebApp.Service.JwtUtils.ValidateToken(String token) in F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp\Service\JwtUtils.cs:line 39
+   at CarolErpPublicWebApp.Extensions.JwtMiddlewareExtensions.Invoke(HttpContext context) in F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp\Extensions\JwtMiddlewareExtensions.cs:line 30
+   at CarolErpPublicWebApp.Extensions.CorsMiddleware.Invoke(HttpContext context) in F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp\Extensions\CorsMiddlewareExtension.cs:line 29
+   at CarolErpPublicWebApp.Extensions.ExceptionMiddleware.Invoke(HttpContext httpContext) in F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp\Extensions\ExceptionMiddlewareExtensions.cs:line 22 -   
+            
+
+2026-04-24 06:49:59.1077 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - 500 - application/json 549.8940ms -   
+            
+
+2026-04-24 06:49:59.1077 - Connection ID "17870283322211434504" disconnecting. -   
+            
+
+2026-04-24 06:56:42.1732 - Registered model binder providers, in the following order: Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider -   
+            
+
+2026-04-24 06:56:42.5118 - Hosting starting -   
+            
+
+2026-04-24 06:56:42.6107 - User profile is available. Using 'C:\Users\vinee\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. -   
+            
+
+2026-04-24 06:56:42.6699 - Reading data from file 'C:\Users\vinee\AppData\Local\ASP.NET\DataProtection-Keys\key-cd93f4b4-b4ce-4fba-881a-64d36cb56e50.xml'. -   
+            
+
+2026-04-24 06:56:42.7125 - Found key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50}. -   
+            
+
+2026-04-24 06:56:42.8166 - Considering key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} with expiration date 2026-06-07 06:27:23Z as default key. -   
+            
+
+2026-04-24 06:56:42.8166 - Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 -   
+            
+
+2026-04-24 06:56:42.8301 - Decrypting secret element using Windows DPAPI. -   
+            
+
+2026-04-24 06:56:42.8301 - Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 -   
+            
+
+2026-04-24 06:56:42.8483 - Opening CNG algorithm 'AES' from provider '(null)' with chaining mode CBC. -   
+            
+
+2026-04-24 06:56:42.8483 - Opening CNG algorithm 'SHA256' from provider '(null)' with HMAC. -   
+            
+
+2026-04-24 06:56:42.8483 - Using key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} as the default key. -   
+            
+
+2026-04-24 06:56:42.8483 - Key ring with default key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} was loaded during application startup. -   
+            
+
+2026-04-24 06:56:42.8784 - Middleware loaded -   
+            
+
+2026-04-24 06:56:42.8964 - Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (14944 B). -   
+            
+
+2026-04-24 06:56:42.8964 - Middleware loaded. Script /_framework/blazor-hotreload.js (799 B). -   
+            
+
+2026-04-24 06:56:43.1910 - Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True} -   
+            
+
+2026-04-24 06:56:43.1910 - Wildcard detected, all requests with hosts will be allowed. -   
+            
+
+2026-04-24 06:56:43.2227 - Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true -   
+            
+
+2026-04-24 06:56:43.2530 - Loaded hosting startup assembly CarolErpPublicWebApp -   
+            
+
+2026-04-24 06:56:43.2530 - Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh -   
+            
+
+2026-04-24 06:56:43.2530 - Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery -   
+            
+
+2026-04-24 06:56:43.2530 - Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net -   
+            
+
+2026-04-24 06:56:43.3189 - Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 06:56:43.3189 - Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 06:56:43.3813 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - - - -   
+            
+
+2026-04-24 06:56:43.4689 - Application started. Press Ctrl+C to shut down. -   
+            
+
+2026-04-24 06:56:43.4719 - Hosting environment: Development -   
+            
+
+2026-04-24 06:56:43.4719 - Content root path: F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp -   
+            
+
+2026-04-24 06:56:43.4719 - Hosting started -   
+            
+
+2026-04-24 06:56:43.6933 - Response markup is scheduled to include Browser Link script injection. -   
+            
+
+2026-04-24 06:56:43.7088 - Response markup is scheduled to include browser refresh script injection. -   
+            
+
+2026-04-24 06:56:43.8367 - Response markup was updated to include Browser Link script injection. -   
+            
+
+2026-04-24 06:56:43.8871 - Response markup was updated to include browser refresh script injection. -   
+            
+
+2026-04-24 06:56:43.8871 - Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - - - -   
+            
+
+2026-04-24 06:56:43.9281 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.js - - - -   
+            
+
+2026-04-24 06:56:43.9281 - Connection ID "18158513698363146248" disconnecting. -   
+            
+
+2026-04-24 06:56:43.9281 - Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - - - -   
+            
+
+2026-04-24 06:56:43.9281 - Script injected: /_framework/aspnetcore-browser-refresh.js -   
+            
+
+2026-04-24 06:56:43.9406 - Connection ID "18230571292401074195" disconnecting. -   
+            
+
+2026-04-24 06:56:43.9406 - Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 14944 application/javascript;+charset=utf-8 50.9579ms -   
+            
+
+2026-04-24 06:56:43.9406 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 - text/html;charset=utf-8 593.7526ms -   
+            
+
+2026-04-24 06:56:43.9691 - Connection ID "18374686484771897353" disconnecting. -   
+            
+
+2026-04-24 06:56:43.9691 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.js - 200 - application/javascript;charset=utf-8 80.2680ms -   
+            
+
+2026-04-24 06:56:44.0206 - Connection ID "18014398514582257669" disconnecting. -   
+            
+
+2026-04-24 06:56:44.0206 - Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 90.1902ms -   
+            
+
+2026-04-24 06:56:44.2123 - Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - - - -   
+            
+
+2026-04-24 06:56:44.2586 - Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 60.7440ms -   
+            
+
+2026-04-24 06:57:07.4839 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 06:57:07.4873 - POST requests are not supported -   
+            
+
+2026-04-24 06:57:07.5450 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:57:07.5450 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:57:07.5450 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:57:07.5527 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 06:57:07.5527 - CORS policy execution successful. -   
+            
+
+2026-04-24 06:57:07.8236 - Successfully validated the token. -   
+            
+
+2026-04-24 06:57:07.8236 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 06:57:07.8372 - Authorization was successful. -   
+            
+
+2026-04-24 06:57:07.8372 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:57:07.9027 - Route matched with {action = "PostCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 06:57:07.9027 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 06:57:07.9027 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 06:57:07.9027 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 06:57:07.9027 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 06:57:07.9027 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 06:57:07.9027 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:57:07.9027 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:57:07.9174 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:57:07.9174 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 06:57:07.9249 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 06:57:07.9544 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 06:57:07.9544 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:57:07.9544 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:57:07.9544 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:57:07.9681 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:57:08.0345 - Calling API to post admin verification. -   
+            
+
+2026-04-24 06:57:08.4194 - Admin verification response received. -   
+            
+
+2026-04-24 06:57:08.4266 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 06:57:08.4266 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 06:57:08.4266 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 06:57:08.4266 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 06:57:08.4266 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 06:57:08.4266 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 06:57:08.4547 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp) in 538.9347ms -   
+            
+
+2026-04-24 06:57:08.4547 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:57:08.4547 - Connection ID "18374686493361831960" disconnecting. -   
+            
+
+2026-04-24 06:57:08.4547 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - 200 - text/plain;+charset=utf-8 973.8077ms -   
+            
+
+2026-04-24 06:57:35.8167 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 69 -   
+            
+
+2026-04-24 06:57:35.8167 - POST requests are not supported -   
+            
+
+2026-04-24 06:57:35.8167 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:57:35.8167 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:57:35.8167 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:57:35.8167 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 06:57:35.8167 - CORS policy execution successful. -   
+            
+
+2026-04-24 06:57:35.8167 - Successfully validated the token. -   
+            
+
+2026-04-24 06:57:35.8167 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 06:57:35.8167 - Authorization was successful. -   
+            
+
+2026-04-24 06:57:35.8167 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:57:35.8167 - Route matched with {action = "PostCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 06:57:35.8167 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 06:57:35.8167 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 06:57:35.8167 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 06:57:35.8167 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 06:57:35.8167 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 06:57:35.8167 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:57:35.8167 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:57:35.8317 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:57:35.8317 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 06:57:35.8317 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 06:57:35.8317 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 06:57:35.8317 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:57:35.8317 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:57:35.8317 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:57:35.8317 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:57:35.8317 - Calling API to post admin verification. -   
+            
+
+2026-04-24 06:57:35.9839 - Admin verification response received. -   
+            
+
+2026-04-24 06:57:35.9839 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 06:57:35.9839 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 06:57:35.9839 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 06:57:35.9839 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 06:57:35.9839 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 06:57:35.9839 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 06:57:35.9839 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp) in 155.7588ms -   
+            
+
+2026-04-24 06:57:35.9839 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:57:35.9839 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - 200 - text/plain;+charset=utf-8 169.3154ms -   
+            
+
+2026-04-24 06:58:20.1968 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 69 -   
+            
+
+2026-04-24 06:58:20.1968 - POST requests are not supported -   
+            
+
+2026-04-24 06:58:20.1968 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:58:20.1968 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:58:20.1968 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:58:20.1968 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 06:58:20.1968 - CORS policy execution successful. -   
+            
+
+2026-04-24 06:58:20.1968 - Successfully validated the token. -   
+            
+
+2026-04-24 06:58:20.1968 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 06:58:20.1968 - Authorization was successful. -   
+            
+
+2026-04-24 06:58:20.1968 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:58:20.1968 - Route matched with {action = "PostCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 06:58:20.1968 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 06:58:20.1968 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 06:58:20.1968 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 06:58:20.1968 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 06:58:20.1968 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 06:58:20.1968 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:58:20.1968 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:58:20.1968 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:58:20.1968 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 06:58:20.2074 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 06:58:20.2074 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 06:58:20.2074 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:58:20.2074 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:58:20.2074 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:58:20.2074 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:58:20.2074 - Calling API to post admin verification. -   
+            
+
+2026-04-24 06:58:20.3063 - Admin verification response received. -   
+            
+
+2026-04-24 06:58:20.3063 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 06:58:20.3063 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 06:58:20.3063 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 06:58:20.3063 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 06:58:20.3063 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 06:58:20.3063 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 06:58:20.3063 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp) in 99.98ms -   
+            
+
+2026-04-24 06:58:20.3063 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:58:20.3063 - Connection ID "18374686493361831962" disconnecting. -   
+            
+
+2026-04-24 06:58:20.3063 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - 200 - text/plain;+charset=utf-8 110.9517ms -   
+            
+
+2026-04-24 06:59:31.3412 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 69 -   
+            
+
+2026-04-24 06:59:31.3412 - POST requests are not supported -   
+            
+
+2026-04-24 06:59:31.3412 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:59:31.3412 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 06:59:31.3412 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:59:31.3412 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 06:59:31.3412 - CORS policy execution successful. -   
+            
+
+2026-04-24 06:59:31.3412 - Successfully validated the token. -   
+            
+
+2026-04-24 06:59:31.3412 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 06:59:31.3412 - Authorization was successful. -   
+            
+
+2026-04-24 06:59:31.3412 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:59:31.3412 - Route matched with {action = "PostCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 06:59:31.3412 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 06:59:31.3412 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 06:59:31.3412 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 06:59:31.3412 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 06:59:31.3412 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 06:59:31.3412 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:59:31.3412 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 06:59:31.3412 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:59:31.3412 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 06:59:31.3412 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 06:59:31.3412 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 06:59:31.3412 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:59:31.3412 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:59:31.3412 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 06:59:31.3412 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 06:59:39.2578 - Calling API to post admin verification. -   
+            
+
+2026-04-24 06:59:46.2479 - Admin verification response received. -   
+            
+
+2026-04-24 06:59:48.5715 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 06:59:48.5715 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 06:59:48.5715 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 06:59:48.5715 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 06:59:48.5715 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 06:59:48.5715 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 06:59:48.5715 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp) in 17228.9374ms -   
+            
+
+2026-04-24 06:59:48.5715 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 06:59:51.9537 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - 200 - text/plain;+charset=utf-8 20613.2055ms -   
+            
+
+2026-04-24 07:00:09.6137 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 07:00:09.6137 - POST requests are not supported -   
+            
+
+2026-04-24 07:00:09.6137 - 1 candidate(s) found for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 07:00:09.6137 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostCarolERPCtl' is valid for the request path '/api/MfaApi/PostCarolERPCtl' -   
+            
+
+2026-04-24 07:00:09.6137 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:00:09.6137 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 07:00:09.6137 - CORS policy execution successful. -   
+            
+
+2026-04-24 07:00:09.6137 - Successfully validated the token. -   
+            
+
+2026-04-24 07:00:09.6137 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 07:00:09.6137 - Authorization was successful. -   
+            
+
+2026-04-24 07:00:09.6137 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:00:09.6137 - Route matched with {action = "PostCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 07:00:09.6137 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 07:00:09.6137 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 07:00:09.6137 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 07:00:09.6137 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 07:00:09.6137 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 07:00:09.6137 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:00:09.6137 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:00:09.6137 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:00:09.6137 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 07:00:09.6137 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 07:00:09.6137 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 07:00:09.6137 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:00:09.6137 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:00:09.6137 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:00:09.6137 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:00:15.1978 - Calling API to post admin verification. -   
+            
+
+2026-04-24 07:02:15.0168 - Registered model binder providers, in the following order: Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider -   
+            
+
+2026-04-24 07:02:15.2232 - Hosting starting -   
+            
+
+2026-04-24 07:02:15.3125 - User profile is available. Using 'C:\Users\vinee\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. -   
+            
+
+2026-04-24 07:02:15.3722 - Reading data from file 'C:\Users\vinee\AppData\Local\ASP.NET\DataProtection-Keys\key-cd93f4b4-b4ce-4fba-881a-64d36cb56e50.xml'. -   
+            
+
+2026-04-24 07:02:15.4145 - Found key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50}. -   
+            
+
+2026-04-24 07:02:15.4417 - Considering key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} with expiration date 2026-06-07 06:27:23Z as default key. -   
+            
+
+2026-04-24 07:02:15.4417 - Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 -   
+            
+
+2026-04-24 07:02:15.4550 - Decrypting secret element using Windows DPAPI. -   
+            
+
+2026-04-24 07:02:15.4550 - Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=10.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 -   
+            
+
+2026-04-24 07:02:15.4550 - Opening CNG algorithm 'AES' from provider '(null)' with chaining mode CBC. -   
+            
+
+2026-04-24 07:02:15.4550 - Opening CNG algorithm 'SHA256' from provider '(null)' with HMAC. -   
+            
+
+2026-04-24 07:02:15.4550 - Using key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} as the default key. -   
+            
+
+2026-04-24 07:02:15.4718 - Key ring with default key {cd93f4b4-b4ce-4fba-881a-64d36cb56e50} was loaded during application startup. -   
+            
+
+2026-04-24 07:02:15.4882 - Middleware loaded -   
+            
+
+2026-04-24 07:02:15.4882 - Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (14944 B). -   
+            
+
+2026-04-24 07:02:15.4882 - Middleware loaded. Script /_framework/blazor-hotreload.js (799 B). -   
+            
+
+2026-04-24 07:02:15.7834 - Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True} -   
+            
+
+2026-04-24 07:02:15.7834 - Wildcard detected, all requests with hosts will be allowed. -   
+            
+
+2026-04-24 07:02:15.8144 - Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true -   
+            
+
+2026-04-24 07:02:15.8313 - Loaded hosting startup assembly CarolErpPublicWebApp -   
+            
+
+2026-04-24 07:02:15.8313 - Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh -   
+            
+
+2026-04-24 07:02:15.8313 - Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery -   
+            
+
+2026-04-24 07:02:15.8313 - Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net -   
+            
+
+2026-04-24 07:02:15.8945 - Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 07:02:15.8945 - Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 07:02:15.9295 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - - - -   
+            
+
+2026-04-24 07:02:16.0363 - Application started. Press Ctrl+C to shut down. -   
+            
+
+2026-04-24 07:02:16.0687 - Hosting environment: Development -   
+            
+
+2026-04-24 07:02:16.0687 - Content root path: F:\carol\public_api\CarolErpPublicWebApp\CarolErpPublicWebApp -   
+            
+
+2026-04-24 07:02:16.0687 - Hosting started -   
+            
+
+2026-04-24 07:02:16.2939 - Response markup is scheduled to include Browser Link script injection. -   
+            
+
+2026-04-24 07:02:16.3457 - Response markup is scheduled to include browser refresh script injection. -   
+            
+
+2026-04-24 07:02:16.4310 - Response markup was updated to include Browser Link script injection. -   
+            
+
+2026-04-24 07:02:16.4739 - Response markup was updated to include browser refresh script injection. -   
+            
+
+2026-04-24 07:02:16.5080 - Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - - - -   
+            
+
+2026-04-24 07:02:16.5080 - Connection ID "18158513706953080852" disconnecting. -   
+            
+
+2026-04-24 07:02:16.5260 - Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - - - -   
+            
+
+2026-04-24 07:02:16.5260 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.js - - - -   
+            
+
+2026-04-24 07:02:16.5401 - Script injected: /_framework/aspnetcore-browser-refresh.js -   
+            
+
+2026-04-24 07:02:16.5401 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 - text/html;charset=utf-8 619.9511ms -   
+            
+
+2026-04-24 07:02:16.5401 - Connection ID "18014398514582257673" disconnecting. -   
+            
+
+2026-04-24 07:02:16.5401 - Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 14944 application/javascript;+charset=utf-8 33.2032ms -   
+            
+
+2026-04-24 07:02:16.5730 - Connection ID "18302628899323904009" disconnecting. -   
+            
+
+2026-04-24 07:02:16.5730 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.js - 200 - application/javascript;charset=utf-8 45.1281ms -   
+            
+
+2026-04-24 07:02:16.6186 - Connection ID "18302628890733969428" disconnecting. -   
+            
+
+2026-04-24 07:02:16.6186 - Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 94.4110ms -   
+            
+
+2026-04-24 07:02:16.7757 - Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - - - -   
+            
+
+2026-04-24 07:02:16.8114 - Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 35.7196ms -   
+            
+
+2026-04-24 07:02:43.6068 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 07:02:43.6068 - POST requests are not supported -   
+            
+
+2026-04-24 07:02:43.7248 - 1 candidate(s) found for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:02:43.7248 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostMfaCarolERPCtl' is valid for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:02:43.7248 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:02:43.7248 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 07:02:43.7248 - CORS policy execution successful. -   
+            
+
+2026-04-24 07:02:44.1807 - Successfully validated the token. -   
+            
+
+2026-04-24 07:02:44.1807 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 07:02:44.4098 - Authorization was successful. -   
+            
+
+2026-04-24 07:02:44.4424 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:02:44.8416 - Route matched with {action = "PostMfaCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostMfaCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 07:02:44.8416 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 07:02:44.8416 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 07:02:44.8416 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 07:02:44.8416 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 07:02:44.8416 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 07:02:44.8517 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:02:44.8517 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:02:44.8619 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:02:44.8619 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 07:02:44.8619 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 07:02:44.9116 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 07:02:44.9116 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:02:44.9116 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:02:44.9116 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:02:44.9344 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:02:49.3374 - Calling API to post admin verification. -   
+            
+
+2026-04-24 07:02:54.7994 - Admin verification response received. -   
+            
+
+2026-04-24 07:02:57.6443 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 07:02:57.6535 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 07:02:57.6535 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 07:02:57.6535 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 07:02:57.6535 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 07:02:57.6535 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 07:02:57.6689 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp) in 12813.8243ms -   
+            
+
+2026-04-24 07:02:57.6689 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:03:00.4367 - Connection ID "18014398514582257677" disconnecting. -   
+            
+
+2026-04-24 07:03:00.4368 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - 200 - text/plain;+charset=utf-8 16830.8731ms -   
+            
+
+2026-04-24 07:15:06.7710 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 07:15:06.7710 - POST requests are not supported -   
+            
+
+2026-04-24 07:15:06.7710 - 1 candidate(s) found for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:15:06.7710 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostMfaCarolERPCtl' is valid for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:15:06.7710 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:15:06.7710 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 07:15:06.7710 - CORS policy execution successful. -   
+            
+
+2026-04-24 07:15:06.8152 - Successfully validated the token. -   
+            
+
+2026-04-24 07:15:06.8152 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 07:15:06.8152 - Authorization was successful. -   
+            
+
+2026-04-24 07:15:06.8152 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:15:06.8152 - Route matched with {action = "PostMfaCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostMfaCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 07:15:06.8152 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 07:15:06.8152 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 07:15:06.8152 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 07:15:06.8152 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 07:15:06.8152 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 07:15:06.8152 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:15:06.8152 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:15:06.8152 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:15:06.8152 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 07:15:06.8152 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 07:15:06.8152 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 07:15:06.8152 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:15:06.8152 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:15:06.8152 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:15:06.8152 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:15:18.8168 - Calling API to post admin verification. -   
+            
+
+2026-04-24 07:15:42.9597 - Admin verification response received. -   
+            
+
+2026-04-24 07:16:04.5157 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 07:16:04.5157 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 07:16:04.5157 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 07:16:04.5157 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 07:16:04.5157 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 07:16:04.5157 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 07:16:04.5157 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp) in 57699.6278ms -   
+            
+
+2026-04-24 07:16:04.5157 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:16:04.5157 - Connection ID "18158513698363146253" disconnecting. -   
+            
+
+2026-04-24 07:16:04.5157 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - 200 - text/plain;+charset=utf-8 57746.9897ms -   
+            
+
+2026-04-24 07:16:28.6672 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - - - -   
+            
+
+2026-04-24 07:16:28.6672 - Response markup is scheduled to include Browser Link script injection. -   
+            
+
+2026-04-24 07:16:28.6672 - Response markup is scheduled to include browser refresh script injection. -   
+            
+
+2026-04-24 07:16:28.6767 - Response markup was updated to include Browser Link script injection. -   
+            
+
+2026-04-24 07:16:28.6767 - Response markup was updated to include browser refresh script injection. -   
+            
+
+2026-04-24 07:16:28.6767 - Connection ID "18374686493361831968" disconnecting. -   
+            
+
+2026-04-24 07:16:28.6767 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 - text/html;charset=utf-8 10.2324ms -   
+            
+
+2026-04-24 07:16:28.7290 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.js - - - -   
+            
+
+2026-04-24 07:16:28.7290 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.js - 200 - application/javascript;charset=utf-8 1.0152ms -   
+            
+
+2026-04-24 07:16:28.7290 - Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - - - -   
+            
+
+2026-04-24 07:16:28.7290 - Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - - - -   
+            
+
+2026-04-24 07:16:28.7397 - Script injected: /_framework/aspnetcore-browser-refresh.js -   
+            
+
+2026-04-24 07:16:28.7397 - Connection ID "18374686480476930058" disconnecting. -   
+            
+
+2026-04-24 07:16:28.7397 - Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 14944 application/javascript;+charset=utf-8 2.7318ms -   
+            
+
+2026-04-24 07:16:28.7617 - Connection ID "18014398514582257683" disconnecting. -   
+            
+
+2026-04-24 07:16:28.7617 - Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 24.4482ms -   
+            
+
+2026-04-24 07:16:29.1570 - Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - - - -   
+            
+
+2026-04-24 07:16:29.1570 - Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 07:16:29.1570 - Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 07:16:29.1660 - Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 9.1106ms -   
+            
+
+2026-04-24 07:16:29.1660 - Connection ID "18374686493361831970" disconnecting. -   
+            
+
+2026-04-24 07:16:29.1874 - Request starting HTTP/2 GET https://localhost:44323/swagger/favicon-32x32.png - - - -   
+            
+
+2026-04-24 07:16:29.1993 - The file /favicon-32x32.png was not modified -   
+            
+
+2026-04-24 07:16:29.1993 - Handled. Status code: 304 File: /favicon-32x32.png -   
+            
+
+2026-04-24 07:16:29.1993 - Request finished HTTP/2 GET https://localhost:44323/swagger/favicon-32x32.png - 304 - image/png 13.7816ms -   
+            
+
+2026-04-24 07:16:45.1148 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 07:16:45.1148 - POST requests are not supported -   
+            
+
+2026-04-24 07:16:45.1148 - 1 candidate(s) found for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:16:45.1148 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostMfaCarolERPCtl' is valid for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:16:45.1148 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:16:45.1148 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 07:16:45.1148 - CORS policy execution successful. -   
+            
+
+2026-04-24 07:16:45.1148 - AuthenticationScheme: Bearer was not authenticated. -   
+            
+
+2026-04-24 07:16:45.1148 - Policy authentication schemes  did not succeed -   
+            
+
+2026-04-24 07:16:45.1148 - Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user. -   
+            
+
+2026-04-24 07:16:45.1148 - AuthenticationScheme: Bearer was challenged. -   
+            
+
+2026-04-24 07:16:45.1427 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - 401 - - 28.0440ms -   
+            
+
+2026-04-24 07:16:45.1427 - Connection ID "17942340924839297025" disconnecting. -   
+            
+
+2026-04-24 07:17:00.3301 - Request starting HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - application/json 68 -   
+            
+
+2026-04-24 07:17:00.3301 - POST requests are not supported -   
+            
+
+2026-04-24 07:17:00.3301 - 1 candidate(s) found for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:17:00.3301 - Endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' with route pattern 'api/MfaApi/PostMfaCarolERPCtl' is valid for the request path '/api/MfaApi/PostMfaCarolERPCtl' -   
+            
+
+2026-04-24 07:17:00.3301 - Request matched endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:17:00.3301 - The request has an origin header: 'https://localhost:44323'. -   
+            
+
+2026-04-24 07:17:00.3301 - CORS policy execution successful. -   
+            
+
+2026-04-24 07:17:00.3301 - Successfully validated the token. -   
+            
+
+2026-04-24 07:17:00.3301 - AuthenticationScheme: Bearer was successfully authenticated. -   
+            
+
+2026-04-24 07:17:00.3301 - Authorization was successful. -   
+            
+
+2026-04-24 07:17:00.3301 - Executing endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:17:00.3301 - Route matched with {action = "PostMfaCarolERPCtl", controller = "ExportOrder"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostMfaCarolERPCtl(CarolErpPublicWebApp.DTO.Request.ReqDto) on controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp). -   
+            
+
+2026-04-24 07:17:00.3301 - Execution plan of authorization filters (in the following order): None -   
+            
+
+2026-04-24 07:17:00.3301 - Execution plan of resource filters (in the following order): None -   
+            
+
+2026-04-24 07:17:00.3301 - Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000) -   
+            
+
+2026-04-24 07:17:00.3301 - Execution plan of exception filters (in the following order): None -   
+            
+
+2026-04-24 07:17:00.3301 - Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000) -   
+            
+
+2026-04-24 07:17:00.3301 - Executing controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:17:00.3301 - Executed controller factory for controller CarolErpPublicWebApp.Controllers.ExportOrderController (CarolErpPublicWebApp) -   
+            
+
+2026-04-24 07:17:00.3301 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:17:00.3301 - Attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' using the name '' in request data ... -   
+            
+
+2026-04-24 07:17:00.3301 - Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'. -   
+            
+
+2026-04-24 07:17:00.3301 - JSON input formatter succeeded, deserializing to type 'CarolErpPublicWebApp.DTO.Request.ReqDto' -   
+            
+
+2026-04-24 07:17:00.3301 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:17:00.3301 - Done attempting to bind parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:17:00.3301 - Attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto' ... -   
+            
+
+2026-04-24 07:17:00.3301 - Done attempting to validate the bound parameter 'reqDto' of type 'CarolErpPublicWebApp.DTO.Request.ReqDto'. -   
+            
+
+2026-04-24 07:17:02.4457 - Calling API to post admin verification. -   
+            
+
+2026-04-24 07:17:02.6250 - Admin verification response received. -   
+            
+
+2026-04-24 07:17:02.6250 - List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter -   
+            
+
+2026-04-24 07:17:02.6250 - No information found on request to perform content negotiation. -   
+            
+
+2026-04-24 07:17:02.6250 - Attempting to select an output formatter without using a content type as no explicit content types were specified for the response. -   
+            
+
+2026-04-24 07:17:02.6250 - Attempting to select the first formatter in the output formatters list which can write the result. -   
+            
+
+2026-04-24 07:17:02.6250 - Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response. -   
+            
+
+2026-04-24 07:17:02.6250 - Executing OkObjectResult, writing value of type 'System.String'. -   
+            
+
+2026-04-24 07:17:02.6250 - Executed action CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp) in 2278.6093ms -   
+            
+
+2026-04-24 07:17:02.6250 - Executed endpoint 'CarolErpPublicWebApp.Controllers.ExportOrderController.PostMfaCarolERPCtl (CarolErpPublicWebApp)' -   
+            
+
+2026-04-24 07:17:02.6250 - Request finished HTTP/2 POST https://localhost:44323/api/MfaApi/PostMfaCarolERPCtl - 200 - text/plain;+charset=utf-8 2295.8166ms -   
+            
+
+2026-04-24 07:17:02.6250 - Connection ID "18158513706953080858" disconnecting. -   
+            
+
+2026-04-24 07:17:26.9614 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.html - - - -   
+            
+
+2026-04-24 07:17:26.9614 - Response markup is scheduled to include Browser Link script injection. -   
+            
+
+2026-04-24 07:17:26.9614 - Response markup is scheduled to include browser refresh script injection. -   
+            
+
+2026-04-24 07:17:26.9614 - Response markup was updated to include Browser Link script injection. -   
+            
+
+2026-04-24 07:17:26.9614 - Response markup was updated to include browser refresh script injection. -   
+            
+
+2026-04-24 07:17:26.9614 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.html - 200 - text/html;charset=utf-8 4.1189ms -   
+            
+
+2026-04-24 07:17:26.9614 - Connection ID "18374686480476930062" disconnecting. -   
+            
+
+2026-04-24 07:17:27.0295 - Request starting HTTP/2 GET https://localhost:44323/swagger/index.js - - - -   
+            
+
+2026-04-24 07:17:27.0295 - Request starting HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - - - -   
+            
+
+2026-04-24 07:17:27.0295 - Request finished HTTP/2 GET https://localhost:44323/swagger/index.js - 200 - application/javascript;charset=utf-8 1.3938ms -   
+            
+
+2026-04-24 07:17:27.0295 - Script injected: /_framework/aspnetcore-browser-refresh.js -   
+            
+
+2026-04-24 07:17:27.0295 - Request finished HTTP/2 GET https://localhost:44323/_framework/aspnetcore-browser-refresh.js - 200 14944 application/javascript;+charset=utf-8 0.8876ms -   
+            
+
+2026-04-24 07:17:27.0295 - Request starting HTTP/2 GET https://localhost:44323/_vs/browserLink - - - -   
+            
+
+2026-04-24 07:17:27.0504 - Connection ID "18302628890733969430" disconnecting. -   
+            
+
+2026-04-24 07:17:27.0504 - Request finished HTTP/2 GET https://localhost:44323/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 17.4191ms -   
+            
+
+2026-04-24 07:17:27.2142 - Request starting HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - - - -   
+            
+
+2026-04-24 07:17:27.2142 - Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 07:17:27.2142 - Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0. -   
+            
+
+2026-04-24 07:17:27.2142 - Connection ID "18230571292401074201" disconnecting. -   
+            
+
+2026-04-24 07:17:27.2142 - Request finished HTTP/2 GET https://localhost:44323/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 5.5828ms -   
+            
+

@@ -1,0 +1,6 @@
+@CarolErpPublicWebApp_HostAddress = http://localhost:5134
+
+GET {{CarolErpPublicWebApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

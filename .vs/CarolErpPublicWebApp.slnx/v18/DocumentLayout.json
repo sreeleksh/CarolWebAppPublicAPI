@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\carol\\public_api\\CarolErpPublicWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\entities\\errordetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\entities\\errordetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\controllers\\exportordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\controllers\\exportordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\apicalls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\apicalls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\extensions\\exceptionmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\extensions\\exceptionmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\extensions\\corsmiddlewareextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\extensions\\corsmiddlewareextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\service\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\service\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\controllers\\carolerpcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\controllers\\carolerpcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\carolerppublicwebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\carolerppublicwebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\contracts\\ijwtutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\contracts\\ijwtutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\service\\jwtutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\service\\jwtutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\extensions\\jwtmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\extensions\\jwtmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\request\\adminreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\request\\adminreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\service\\logcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\service\\logcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\entities\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\entities\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\response\\resdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\response\\resdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\request\\statusreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\request\\statusreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\request\\reqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\request\\reqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\request\\passworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\request\\passworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\dto\\request\\advefdocuploadreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\dto\\request\\advefdocuploadreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|f:\\carol\\public_api\\carolerppublicwebapp\\carolerppublicwebapp\\contracts\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBD6446B-C001-5042-628F-C9454D510D89}|CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj|solutionrelative:carolerppublicwebapp\\contracts\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExportOrderController.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Controllers\\ExportOrderController.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Controllers\\ExportOrderController.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Controllers\\ExportOrderController.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Controllers\\ExportOrderController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAMwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:17:22.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarolERPController.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Controllers\\CarolERPController.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Controllers\\CarolERPController.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Controllers\\CarolERPController.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Controllers\\CarolERPController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:34:54.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionMiddlewareExtensions.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Extensions\\ExceptionMiddlewareExtensions.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAvwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:19:05.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T11:03:49.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorDetails.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Entities\\ErrorDetails.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Entities\\ErrorDetails.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Entities\\ErrorDetails.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Entities\\ErrorDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:44.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "APICalls.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\APICalls.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\APICalls.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\APICalls.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\APICalls.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAewDYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:36.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoggerService.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Service\\LoggerService.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Service\\LoggerService.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Service\\LoggerService.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Service\\LoggerService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAewBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:19:38.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CorsMiddlewareExtension.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Extensions\\CorsMiddlewareExtension.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Extensions\\CorsMiddlewareExtension.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Extensions\\CorsMiddlewareExtension.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Extensions\\CorsMiddlewareExtension.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAewB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:59.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Program.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Program.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:58:50.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\appsettings.json",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\appsettings.json",
+              "RelativeToolTip": "CarolErpPublicWebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T11:28:02.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CarolErpPublicWebApp.csproj",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj",
+              "RelativeToolTip": "CarolErpPublicWebApp\\CarolErpPublicWebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-22T11:05:18.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IjwtUtils.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Contracts\\IjwtUtils.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Contracts\\IjwtUtils.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Contracts\\IjwtUtils.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Contracts\\IjwtUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:16:25.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JwtUtils.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Service\\JwtUtils.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Service\\JwtUtils.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Service\\JwtUtils.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Service\\JwtUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:19:23.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtMiddlewareExtensions.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Extensions\\JwtMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Extensions\\JwtMiddlewareExtensions.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Extensions\\JwtMiddlewareExtensions.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Extensions\\JwtMiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:19:11.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminReqDto.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\AdminReqDto.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\Request\\AdminReqDto.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\AdminReqDto.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\Request\\AdminReqDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:17:34.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Nlog.config",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Nlog.config",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Nlog.config",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Nlog.config",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-22T11:25:33.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LogCleanupService.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Service\\LogCleanupService.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Service\\LogCleanupService.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Service\\LogCleanupService.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Service\\LogCleanupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:19:32.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Entities\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Entities\\ErrorResponse.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Entities\\ErrorResponse.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Entities\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:51.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ResDto.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Response\\ResDto.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\Response\\ResDto.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Response\\ResDto.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\Response\\ResDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:30.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StatusReqDto.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\StatusReqDto.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\Request\\StatusReqDto.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\StatusReqDto.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\Request\\StatusReqDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:08.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReqDto.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\ReqDto.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\Request\\ReqDto.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\ReqDto.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\Request\\ReqDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:18:00.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PasswordDto.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\PasswordDto.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\Request\\PasswordDto.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\PasswordDto.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\Request\\PasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:17:48.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdVefDocUploadReqDto.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\AdVefDocUploadReqDto.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\DTO\\Request\\AdVefDocUploadReqDto.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\DTO\\Request\\AdVefDocUploadReqDto.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\DTO\\Request\\AdVefDocUploadReqDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:17:40.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ILoggerService.cs",
+              "DocumentMoniker": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Contracts\\ILoggerService.cs",
+              "RelativeDocumentMoniker": "CarolErpPublicWebApp\\Contracts\\ILoggerService.cs",
+              "ToolTip": "F:\\carol\\public_api\\CarolErpPublicWebApp\\CarolErpPublicWebApp\\Contracts\\ILoggerService.cs",
+              "RelativeToolTip": "CarolErpPublicWebApp\\Contracts\\ILoggerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:16:27.809Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

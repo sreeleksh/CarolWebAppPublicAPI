@@ -1,0 +1,35 @@
+[
+  {
+    "ContainingType": "CarolErpPublicWebApp.Controllers.ExportOrderController",
+    "Method": "PostMfaCarolERPCtl",
+    "RelativePath": "api/MfaApi/PostMfaCarolERPCtl",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reqDto",
+        "Type": "CarolErpPublicWebApp.DTO.Request.ReqDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MfaPublicApi.Controllers.CarolERPController",
+    "Method": "StatusByEmpCode",
+    "RelativePath": "api/MfaApi/StatusByEmpCode",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "statusReqDto",
+        "Type": "CarolErpPublicWebApp.Dto.Request.StatusReqDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "StatusByEmpCode"
+  }
+]
